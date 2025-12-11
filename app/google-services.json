@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "566126216984",
+    "firebase_url": "https://pmob184-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "pmob184",
+    "storage_bucket": "pmob184.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:566126216984:android:5a833a175f6c830332406d",
+        "android_client_info": {
+          "package_name": "com.fathir.prak8"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBPpdQ6VWFgTtkb8RJxAkwY_Uo9hbkzntk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:566126216984:android:e34aa0e821dc3a8132406d",
+        "android_client_info": {
+          "package_name": "com.sisi.firebase184"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBPpdQ6VWFgTtkb8RJxAkwY_Uo9hbkzntk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
